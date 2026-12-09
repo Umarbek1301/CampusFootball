@@ -1,0 +1,19 @@
+# Secrets
+*.pem
+.env
+config.txt
+bot.env
+
+# C++ build files
+build/
+cmake-build-*/
+*.exe
+*.obj
+*.a
+
+# Python
+__pycache__/
+*.pyc
+
+# Runtime data
+bot_state.json
